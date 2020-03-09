@@ -4,9 +4,9 @@
 
 ## Summary data
 
-**Team Number** - ?
+**Team Number** - 14
 
-**Sprint Technical Leads** - ?
+**Sprint Technical Leads** - Ben
 
 **Sprint Start Date** - 03/02/2020
 
@@ -17,7 +17,7 @@
 
 ### User stories
 
-- For each turn, the player rolls the two dice. They move the number of spaces shown on the dice and arrive at a board space.Players move clockwisearound the board.
+- For each turn, the player rolls the two dice. They move the number of spaces shown on the dice and arrive at a board space.Players move clockwise around the board.
 
 - The game is for 2-6 players. Each player is assigned one of the game tokens. The tokens are: boot, smartphone, goblet, hatstand, cat and spoon. Each player takes a turn by rolling two dice to determine how they move around the board. At the outset, all players start on the board space labelled Go and move clockwise around the board.
 
