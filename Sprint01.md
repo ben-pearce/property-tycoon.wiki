@@ -5,8 +5,11 @@
 ## Summary data
 
 **Team Number** - ?
+
 **Sprint Technical Leads** - ?
+
 **Sprint Start Date** - 03/02/2020
+
 **Sprint End Date** - 17/02/2020
 
 
@@ -61,4 +64,4 @@ _Image of class diagram_
 
 ## Summary
 
-    With this sprint we now have a dynamically generated game board from a configuration file which was built from the excel spreadsheets provided by the client. A pair of dice appear on screen and are rolled when the user clicks anywhere on the screen. The player token then moves around the board accordingly.
+With this sprint we now have a dynamically generated game board from a configuration file which was built from the excel spreadsheets provided by the client. A pair of dice appear on screen and are rolled when the user clicks anywhere on the screen. The player token then moves around the board accordingly.
