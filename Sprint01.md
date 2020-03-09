@@ -53,7 +53,7 @@
 
 ### Class Diagram
 
-_Image of class diagram_
+![PropertyTycoon Class Diagram](https://user-images.githubusercontent.com/20372099/76216671-ed606780-6208-11ea-8cff-bd1087014719.jpg)
 
 
 ## Test plan
